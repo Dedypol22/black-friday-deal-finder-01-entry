@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#20221f">
+  <title>DealHunt — Black Friday &amp; Cyber Monday 2026</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./main.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/" aria-label="DealHunt home"><span class="brand-mark">D</span><span>DEAL<span class="brand-accent">HUNT</span></span></a>
+    <span class="edition">2026 HOLIDAY EDITION</span>
+    <a class="top-link" href="#deals">Browse deals <span aria-hidden="true">↘</span></a>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> THE SHORTLIST THAT SAVES YOU TIME</p>
+        <h1 id="page-title">Deal<span>Hunt</span></h1>
+        <p class="hero-subtitle">Black Friday &amp; Cyber Monday 2026 — real deals, checked today.</p>
+        <p class="event-line"><span class="calendar-mark" aria-hidden="true">▦</span> Black Friday 27 Nov <span class="event-dash">—</span> Cyber Monday 1 Dec 2026</p>
+      </div>
+      <div class="hero-aside"><span class="aside-label">THE BIG WEEKEND</span><strong>Skip the noise.<br><em>Find the drop.</em></strong><span class="aside-rule"></span><span class="aside-foot">25 deals · 11 categories</span></div>
+    </section>
+    <section class="stats" aria-label="Deal finder statistics">
+      <div class="stat"><span class="stat-value" id="stat-deals">—</span><span class="stat-label">VERIFIED DEALS</span></div>
+      <div class="stat"><span class="stat-value" id="stat-stores">—</span><span class="stat-label">RETAILERS</span></div>
+      <div class="stat"><span class="stat-value" id="stat-discount">—</span><span class="stat-label">BIGGEST DROP</span></div>
+      <div class="stat stat-checked"><span class="stat-value" id="stat-checked">—</span><span class="stat-label">PRICES LAST CHECKED</span></div>
+    </section>
+    <p class="check-method"><span class="method-mark" aria-hidden="true">✓</span><span><strong>How we check:</strong> Each price was read today at the retailer or a deals source naming the store. Every card shows its check time and source.</span></p>
+    <section class="finder" id="deals" aria-labelledby="finder-title">
+      <div class="finder-heading"><div><p class="eyebrow eyebrow-dark">THE LIVE SHORTLIST</p><h2 id="finder-title">Find your deal<span>.</span></h2></div><span class="finder-stamp">HAND-PICKED<br>PRICE DROPS</span></div>
+      <div class="controls">
+        <label class="search-wrap"><span class="search-icon" aria-hidden="true"></span><span class="visually-hidden">Search product or store</span><input id="search" type="search" placeholder="Search products or stores…" autocomplete="off"></label>
+        <label class="select-wrap"><span class="select-caption">STORE</span><select id="store-filter" aria-label="Filter by store"><option value="all">All stores</option></select></label>
+        <label class="select-wrap"><span class="select-caption">MIN. DROP</span><select id="discount-filter" aria-label="Minimum discount"><option value="0">Any discount</option><option value="30">30%+</option><option value="40">40%+</option><option value="50">50%+</option><option value="60">60%+</option></select></label>
+        <label class="select-wrap sort-wrap"><span class="select-caption">SORT BY</span><select id="sort-filter" aria-label="Sort deals"><option value="discount">Biggest discount</option><option value="price">Lowest sale price</option><option value="verdict">Best verdict first</option><option value="newest">Newest checked</option></select></label>
+      </div>
+      <div class="category-row" id="categories" aria-label="Filter by category"></div>
+      <div class="results-line"><p id="result-count" aria-live="polite">Showing — deals</p><button id="clear-filters" class="clear-button" type="button">Clear filters <span aria-hidden="true">↺</span></button></div>
+      <div id="deal-grid" class="deal-grid" aria-live="polite"></div>
+      <div id="empty-state" class="empty-state" hidden><span class="empty-mark" aria-hidden="true">⌕</span><h3>No deals match</h3><p>Try clearing the filters and searching again.</p><button id="empty-clear" class="button-dark" type="button">Clear filters</button></div>
+    </section>
+    <section id="detail-view" class="detail-view" hidden></section>
+  </main>
+  <footer class="footer"><span class="footer-brand">DEAL<span>HUNT</span> / 2026</span><span>Prices can change. Always confirm details with the retailer.</span><a href="#deals">Back to deals ↑</a></footer>
+</body>
+</html>
